@@ -4,7 +4,7 @@
 > **Target:** `10.49.164.13`
 > **Difficulty:** Medium
 > **Skills:** Command injection, UPX/binary analysis, SUID privesc, LXC/LXD pivoting, password reuse
-> **Flag:** `THM{_Y0U_F0UND_TH3_C0NTA1N3RS_}`
+> **Flag:** `THM{_xxxxxxx_}`
 
 ---
 
@@ -15,7 +15,7 @@ Web command injection (index.php ?path=)        → RCE as www-data on host1
 UPX-packed SUID binary /usr/.../crypt (pw: mike) → root on host1
 mike's SSH key + internal net sweep             → pivot to host2 (172.16.20.6)
 weak MySQL creds mike:password → accounts.users  → root password bjsig4868fgjjeog
-su root → unzip /root/mike.zip (pw reuse)        → THM{_Y0U_F0UND_TH3_C0NTA1N3RS_}
+su root → unzip /root/mike.zip (pw reuse)        → THM{_xxxxxxx_}
 ```
 
 The room name and "*Look beyond the horizon*" are the hints: you land inside a
@@ -212,7 +212,7 @@ cat mike
 ```
 
 ```
-THM{_Y0U_F0UND_TH3_C0NTA1N3RS_}
+THM{_xxxxxxx_}
 ```
 
 ---
