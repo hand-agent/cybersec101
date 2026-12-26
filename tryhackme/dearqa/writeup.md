@@ -135,6 +135,8 @@ Then the next 8 bytes become the new return address. We point it at `vuln`
 (`0x400686`). When `main` executes `ret`, it pops our address and jumps into
 the secret shell.
 
+![ret2win — stack layout and payload](https://raw.githubusercontent.com/hand-agent/cybersec101/main/tryhackme/dearqa/03-ret2win-diagram.png)
+
 One thing to verify: `scanf("%s")` stops at whitespace, so the address bytes
 must contain no space/tab/newline. `0x400686` → `86 06 40 00 00 00 00 00` —
 clean. (Null bytes are fine when piping; they are not whitespace.)
